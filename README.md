@@ -1,4 +1,4 @@
-# Research Intelligence Workspace — Trace Intelligence
+# Research Intelligence Workspace: Trace Intelligence
 
 **From information overload to decision-ready intelligence.** A portfolio-ready, interactive research workspace showing how public information can become a traceable brief rather than another opaque summary.
 
@@ -8,7 +8,7 @@ This repository is a source snapshot of the Manus-hosted portfolio site. It is *
 
 > **Many Sources → Clean Information → Evidence-backed Insights → Actionable Brief**
 
-**Portfolio case owner:** [Lilia Avagyan](https://www.linkedin.com/in/lil-ai-travel) — AI Automation & Agentic Workflows; 10+ years in IT, telecom and business operations. Lilia defined the portfolio goal and research workflow requirements. The interactive frontend and illustrative scenario were implemented with AI-assisted development; one 2026 report example is source-checked. Her separate public [GitHub MCP server](https://github.com/Lilli-Ai/github-mcp-server) and [LangGraph agent](https://github.com/Lilli-Ai/langgraph-business-card-agent) demonstrate related hands-on work; neither repository is presented as the backend of this website. No personal phone, address or private CV is published here.
+**Portfolio case owner:** [Lilia Avagyan](https://www.linkedin.com/in/lil-ai-travel) · AI Automation & Agentic Workflows; 10+ years in IT, telecom and business operations. Lilia defined the portfolio goal and research workflow requirements. The interactive frontend and illustrative scenario were implemented with AI-assisted development; one 2026 report example is source-checked. Her separate public [GitHub MCP server](https://github.com/Lilli-Ai/github-mcp-server) and [LangGraph agent](https://github.com/Lilli-Ai/langgraph-business-card-agent) demonstrate related hands-on work; neither repository is presented as the backend of this website. No personal phone, address or private CV is published here.
 
 **Author-first entry:** `/` introduces Lilia's background and four selected works, in this order: GitHub MCP Server, Business Card Agent, Private AI English Tutor, TravelTech AI Insights. Each card has a focused summary, verified technology tags, and a public GitHub link. The tutor link leads to an architecture write-up rather than source code; the TravelTech repo includes its dashboard code but not an n8n workflow export. Research Intelligence Workspace is a separate featured prototype at `/workspace`, not a feature shared with those unrelated projects.
 
@@ -58,7 +58,7 @@ app.config.ts                         Durable logo URL for platform project bran
 
 Local commands: `pnpm dev:static`, `pnpm check`, `pnpm test`, `pnpm build:static`.
 
-## Production architecture — next phase, not implemented here
+## Production architecture: next phase, not implemented here
 
 ```text
 RSS / public URL / uploaded PDF / newsletter
